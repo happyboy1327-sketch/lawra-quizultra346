@@ -19,8 +19,8 @@ console.log("LAW_QUIZ_MISTRAL_KEY:", process.env.LAW_QUIZ_MISTRAL_KEY ? "존재"
 console.log("FIREBASE_SERVICE_ACCOUNT_KEY:", process.env.FIREBASE_SERVICE_ACCOUNT_KEY ? "존재" : "없음");
 
 const OC_USER_ID = process.env.LAW_GOV_OC;
-const MODEL = 'mistral-medium-latest';
-const MODEL_TIER_FLAG = { modelChanged: false, tier: 'ministral-14b-latest', serverError: true };
+const MODEL = 'mistral-large-latest';
+const MODEL_TIER_FLAG = { modelChanged: false, tier: 'ministral-large-latest', serverError: true };
 const LAW_API_URL = "https://www.law.go.kr/DRF/lawService.do";
 const MISTRAL_MIN_INTERVAL_MS = 800;
 
